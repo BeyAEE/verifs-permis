@@ -4,7 +4,7 @@ Site de révision des **questions de vérification du permis B** pour les élèv
 de l'auto-école ECF Picco/Pechberty à Albi. Sans compte, sans traceur, et
 utilisable hors connexion après la première visite.
 
-**En ligne :** https://beyaee.github.io/verifs-permis/
+**En ligne :** https://www.verifs.ecf-picco.fr/
 
 ## Stack
 
@@ -22,7 +22,7 @@ Le reste : Vitest (tests unitaires), Playwright (bout en bout), sharp
 
 ```bash
 npm install
-npm run dev            # http://localhost:4321/verifs-permis/
+npm run dev            # http://localhost:4321/
 ```
 
 Le service worker n'est actif qu'en production. Pour tester le vrai site :
@@ -76,7 +76,7 @@ certaines versions d'ImageMagick échouent sur les HEIC récents d'iPhone.
 
 ### Placer une zone avec l'éditeur (5 étapes)
 
-1. Ouvre **https://beyaee.github.io/verifs-permis/editeur/** (ou `/editeur/` en local), puis choisis la voiture, la photo et la fiche.
+1. Ouvre **https://www.verifs.ecf-picco.fr/editeur/** (ou `/editeur/` en local), puis choisis la voiture, la photo et la fiche.
 2. Touche la photo pour poser les points du contour. Fais-les glisser pour ajuster, et pince pour zoomer.
 3. Donne un libellé et un gros plan, garde le statut **brouillon**, puis **Enregistrer la zone**.
 4. Passe en **Tester comme un élève** pour vérifier. Si tout est bon, repasse la zone en **valide** et enregistre.
@@ -138,4 +138,4 @@ Le site suit la charte graphique ECF 2026 (logo officiel, police Affogato, palet
 - **Choix de la voiture.** Il est demandé au premier lancement sur les pages élèves. Il n'est pas demandé sur les mentions légales, la page 404 ni l'éditeur.
 - **Astro 5** plutôt que la toute dernière version majeure : API stable et bien connue.
 - **Titres des fiches.** `src/data/sujets.json` donne un intitulé court par fiche (« Feux de croisement ») pour le titre de la page, le sous-titre et les liens entre fiches qui posent la même vérification. Le texte officiel n'est pas touché. Les pages portent aussi des données structurées schema.org : auto-école (DrivingSchool) sur l'accueil, fil d'Ariane ailleurs.
-- **Référencement.** Sur un site de projet GitHub Pages, les moteurs ne lisent que le `robots.txt` de la racine du domaine (`beyaee.github.io/robots.txt`), pas celui du site. L'éditeur est donc exclu par sa balise `noindex`, et le plan du site (`sitemap-index.xml`) est à déclarer dans Google Search Console. Ces deux points sautent si un nom de domaine dédié est branché un jour.
+- **Référencement.** Le site est à la racine de son propre domaine (`www.verifs.ecf-picco.fr`, CNAME vers `beyaee.github.io`, à déclarer dans Settings → Pages → Custom domain) : les moteurs lisent donc son `robots.txt`. L'éditeur est aussi exclu par sa balise `noindex`. Le plan du site (`sitemap-index.xml`) est à déclarer dans Google Search Console.

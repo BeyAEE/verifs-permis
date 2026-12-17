@@ -8,12 +8,12 @@ import { donneesPubliques, type DonneesVehicule, type Manifeste } from './vehicu
 
 export const NOM_SITE = 'Vérifs permis B';
 export const ECOLE = 'ECF Albi';
-export const SITE = 'https://beyaee.github.io';
+export const SITE = 'https://www.verifs.ecf-picco.fr';
 
 /** L'auto-école, pour les données structurées (schema.org DrivingSchool). */
 export const AUTO_ECOLE = {
   '@type': 'DrivingSchool',
-  '@id': `${SITE}/verifs-permis/#auto-ecole`,
+  '@id': `${SITE}/#auto-ecole`,
   name: 'Auto-école ECF Albi (Picco Pechberty)',
   legalName: 'AUTO ECOLE PICCO PECHBERTY',
   telephone: '+33 5 63 54 09 47',
@@ -25,7 +25,7 @@ export const AUTO_ECOLE = {
     addressCountry: 'FR',
   },
   areaServed: 'Albi',
-  logo: `${SITE}/verifs-permis/icones/icon-512.png`,
+  logo: `${SITE}/icones/icon-512.png`,
 };
 
 /** Fil d'Ariane schema.org : [libellé, chemin relatif au site][]. */

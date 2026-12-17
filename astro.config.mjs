@@ -9,8 +9,8 @@ import fixturesPhotos from './scripts/integrations/fixtures-photos.mjs';
 const FIXTURES = process.env.VERIFS_FIXTURES === '1';
 const racine = (p) => fileURLToPath(new URL(p, import.meta.url));
 
-export const SITE = 'https://beyaee.github.io';
-export const BASE = '/verifs-permis';
+export const SITE = 'https://www.verifs.ecf-picco.fr';
+export const BASE = '/';
 
 export default defineConfig({
   site: SITE,

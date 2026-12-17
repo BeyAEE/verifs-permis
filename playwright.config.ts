@@ -10,7 +10,7 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [['github'], ['list']] : 'list',
   use: {
-    baseURL: 'http://localhost:4322/verifs-permis/',
+    baseURL: 'http://localhost:4322/',
     locale: 'fr-FR',
     trace: 'retain-on-failure',
   },
@@ -21,7 +21,7 @@ export default defineConfig({
   ],
   webServer: {
     command: 'npm run build:test && npm run preview:test',
-    url: 'http://localhost:4322/verifs-permis/',
+    url: 'http://localhost:4322/',
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   },
